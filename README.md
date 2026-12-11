@@ -29,6 +29,7 @@ If you find this repository helpful, please consider Stars ⭐ or Sharing ⬆️
 <a name="MISCs" />
 
 ## Workshops, tutorials, talks, blogs, etc.
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - [CVPR-Workshop](https://embodied-ai.org/)
 - [ICCV-Workshop](https://iccv-clvl.github.io/2023/#speakers-section)
 - [CS539-OregonStateUniversity](https://web.engr.oregonstate.edu/~leestef/courses/2019/fall/cs539.html)
